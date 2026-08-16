@@ -1,0 +1,17 @@
+{
+    "name": "Plan de tăiere",
+    "short_name": "Plan tăiere",
+    "description": "Plan de tăiere pentru foi de 2250 × 1600 mm",
+    "start_url": "./plan.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#007aff",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}

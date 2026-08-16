@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: #1c1c1e;
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8e8e93;
+    margin-bottom: 20px;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+.input-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+
+    border: 1px solid #c7c7cc;
+    border-radius: 8px;
+
+    font-size: 16px;
+    outline: none;
+}
+
+.input-row input:focus {
+    border-color: #007aff;
+}
+
+#addButton {
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #007aff;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#addButton:hover {
+    background: #006fe6;
+}
+
+.pieces-section {
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #d1d1d6;
+}
+
+.piece-row {
+    display: flex;
+    align-items: center;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #e5e5ea;
+}
+
+.piece-name {
+    font-size: 16px;
+}
+
+.piece-unit {
+    margin-left: auto;
+    color: #8e8e93;
+}
+
+.delete-button {
+    margin-left: 12px;
+
+    padding: 5px 10px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #ff3b30;
+    color: white;
+
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: #d92d24;
+}
+
+/* Zona în care apare foaia */
+
+.cutting-plan-container {
+    width: 100%;
+    min-height: 320px;
+
+    padding: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    overflow: auto;
+}
+
+#cuttingPlan {
+    position: relative;
+
+    width: 100%;
+    min-height: 300px;
+}
+
+/* Foaia de 2250 × 1600 */
+
+.sheet {
+    position: relative;
+
+    border: 2px solid #1c1c1e;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+/* Piesele */
+
+.piece {
+    position: absolute;
+
+    border: 1px solid #007aff;
+
+    background: rgba(0, 122, 255, 0.08);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+.piece span {
+    font-size: 12px;
+
+    text-align: center;
+
+    white-space: nowrap;
+
+    user-select: none;
+}

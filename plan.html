@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de tăiere</title>
+    <link rel="stylesheet" href="plan.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#007aff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Plan tăiere">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>Plan de tăiere</h1>
+
+    <div class="subtitle">
+        Foaie: 2250 × 1600 mm
+    </div>
+
+    <div class="input-row">
+
+        <input
+            id="widthInput"
+            type="text"
+            inputmode="decimal"
+            placeholder="Lățime"
+        >
+
+        <input
+            id="heightInput"
+            type="text"
+            inputmode="decimal"
+            placeholder="Înălțime"
+        >
+
+        <button id="addButton">
+            Adaugă
+        </button>
+
+    </div>
+
+    <div class="pieces-section">
+
+        <div class="section-title">
+            Piese
+        </div>
+
+        <div id="piecesList"></div>
+
+    </div>
+
+    <div class="cutting-plan-container">
+
+        <div id="cuttingPlan"></div>
+
+    </div>
+
+</div>
+
+<script src="plan.js"></script>
+<script>
+    if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+            navigator.serviceWorker.register("./sw.js")
+                .then(() => {
+                    console.log("PWA activă");
+                })
+                .catch(error => {
+                    console.error(
+                        "Service Worker error:",
+                        error
+                    );
+                });
+        });
+    }
+</script>
+
+</body>
+</html>
